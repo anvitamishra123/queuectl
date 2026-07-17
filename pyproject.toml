@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "queuectl"
+version = "1.0.0"
+description = "A CLI-based background job queue with retries, exponential backoff, and a Dead Letter Queue."
+requires-python = ">=3.8"
+readme = "README.md"
+
+[project.scripts]
+queuectl = "queuectl.cli:main"
+
+[tool.setuptools]
+packages = ["queuectl"]
